@@ -1,0 +1,11 @@
+{
+  "competition": "name-that-llm",
+  "kernel": "fariolgregg/name-that-llm-exp-001-tfidf-linearsvc",
+  "kernel_version": 1,
+  "file": "submission.parquet",
+  "description": "TF-IDF Word+Char LinearSVC Baseline",
+  "ref": 58507064,
+  "kaggle_created_at": "2026-11-18 11:18:59.923000",
+  "status": "COMPLETE",
+  "public_score": 0.296
+}

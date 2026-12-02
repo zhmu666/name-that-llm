@@ -1,0 +1,25 @@
+{
+  "selected": {
+    "name": "EXP-002-E-w0.1",
+    "blocks": [
+      "word",
+      "char",
+      "style"
+    ],
+    "weight": 0.1,
+    "c": 1.0
+  },
+  "oof_gain": 0.06704697986577185,
+  "winning_folds": 5,
+  "compared": [
+    "EXP-002-E-w0.1",
+    "EXP-002-E-w0.25",
+    "EXP-002-E-w0.5"
+  ],
+  "svc_parameters": {
+    "C": 1.0,
+    "dual": true,
+    "random_state": 42,
+    "max_iter": 5000
+  }
+}

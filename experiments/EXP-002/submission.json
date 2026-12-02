@@ -1,0 +1,15 @@
+{
+  "competition": "name-that-llm",
+  "kernel": "fariolgregg/name-that-llm-exp-002-stylometric",
+  "kernel_version": 1,
+  "notebook_url": "https://www.kaggle.com/code/fariolgregg/name-that-llm-exp-002-stylometric",
+  "ref": 58508776,
+  "file": "submission.parquet",
+  "description": "EXP-002: TF-IDF + Stylometric Features, weight=0.1",
+  "status": "COMPLETE",
+  "public_score": 0.343,
+  "exp001_public_score": 0.296,
+  "preview_rows": 3,
+  "preview_sha256": "0fefc4c129b19caa67f495d0aa12fc2118ddddcde04ecd34d9a409189e08f409",
+  "remaining_submissions_after_submit": 3
+}

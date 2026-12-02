@@ -1,0 +1,528 @@
+{
+  "datasets": {
+    "benchmarks-proxy": {
+      "rows": 834,
+      "labels": {
+        "gemini-3.1-pro-preview": 186,
+        "gemini-3.6-flash": 111,
+        "gemini-3.8-flash": 107,
+        "gpt-5.5": 81,
+        "gpt-5.6-luna": 79,
+        "gpt-5.6-sol": 73,
+        "gpt-5.6-terra": 64,
+        "gpt-6-astra": 133
+      },
+      "missing_labels": [
+        "claude-fable-5",
+        "claude-opus-4-6",
+        "claude-opus-4-8",
+        "claude-opus-5",
+        "claude-sonnet-5",
+        "gemini-3.7-flash",
+        "glm-5.3",
+        "glm-5.3-flash",
+        "kimi-k3",
+        "qwen3.8-max"
+      ],
+      "empty_text": 0,
+      "text_chars_quantiles": {
+        "min": 227.0,
+        "p25": 420.25,
+        "median": 642.5,
+        "p75": 977.0,
+        "p95": 1446.35,
+        "max": 1875.0
+      },
+      "unique_texts": 834,
+      "duplicate_excess": 0,
+      "fields": [
+        "run",
+        "bank",
+        "prompt_id",
+        "model",
+        "model_slug",
+        "setting",
+        "target_words",
+        "n_words",
+        "single_paragraph",
+        "finish_reason",
+        "created_at",
+        "request",
+        "text"
+      ],
+      "numeric_audit": {}
+    },
+    "open-pool": {
+      "rows": 231036,
+      "labels": {
+        "claude-fable-5": 12773,
+        "claude-opus-4-6": 11168,
+        "claude-opus-4-8": 12158,
+        "claude-opus-5": 9880,
+        "claude-sonnet-5": 13248,
+        "gemini-3.1-pro-preview": 10513,
+        "gemini-3.6-flash": 18447,
+        "gemini-3.7-flash": 3541,
+        "gemini-3.8-flash": 23542,
+        "glm-5.3": 12450,
+        "glm-5.3-flash": 12745,
+        "gpt-5.5": 14315,
+        "gpt-5.6-luna": 18894,
+        "gpt-5.6-sol": 14720,
+        "gpt-5.6-terra": 15719,
+        "gpt-6-astra": 11841,
+        "kimi-k3": 10516,
+        "qwen3.8-max": 4566
+      },
+      "missing_labels": [],
+      "empty_text": 0,
+      "text_chars_quantiles": {
+        "min": 187.0,
+        "p25": 440.0,
+        "median": 682.0,
+        "p75": 963.0,
+        "p95": 1448.0,
+        "max": 2169.0
+      },
+      "unique_texts": 231036,
+      "duplicate_excess": 0,
+      "fields": [
+        "id",
+        "text",
+        "model",
+        "lab",
+        "prompt_group",
+        "source_dataset",
+        "source_file",
+        "source_license",
+        "origin_hint",
+        "n_words",
+        "also_in",
+        "n_sources",
+        "max_cos_train",
+        "max_sim_train_prompt",
+        "style_score",
+        "flag_kb_proxy",
+        "flag_gemini37_routing_risk",
+        "flag_near_train_prompt",
+        "flag_train_prompt_regen",
+        "prompt_canon",
+        "panel_labels",
+        "prompt_evidence",
+        "match_weight",
+        "gen_reasoning",
+        "gen_reasoning_evidence",
+        "gen_reasoning_raw",
+        "gen_route",
+        "gen_served_model",
+        "gen_date",
+        "flag_kb_proxy_after_ruling"
+      ],
+      "numeric_audit": {
+        "max_cos_train": {
+          "min": 0.027,
+          "max": 0.3,
+          "mean": 0.09938771014041103
+        },
+        "max_sim_train_prompt": {
+          "min": 0.015,
+          "max": 0.4,
+          "mean": 0.09784343565504941
+        }
+      }
+    }
+  },
+  "schemas": {
+    "benchmarks-proxy/ntl_proxy_generations.csv": {
+      "rows": 834,
+      "schema": "run: string\nbank: string\nprompt_id: string\nmodel: string\nmodel_slug: string\nsetting: string\ntarget_words: int64\nn_words: int64\nsingle_paragraph: bool\nfinish_reason: string\ncreated_at: timestamp[s]\nrequest: string\ntext: string",
+      "nulls": {
+        "run": 0,
+        "bank": 0,
+        "prompt_id": 0,
+        "model": 0,
+        "model_slug": 0,
+        "setting": 0,
+        "target_words": 0,
+        "n_words": 0,
+        "single_paragraph": 0,
+        "finish_reason": 0,
+        "created_at": 0,
+        "request": 0,
+        "text": 0
+      }
+    },
+    "open-pool/dataq4_paired.csv": {
+      "rows": 20,
+      "schema": "variant: string\ndescription: string\nmetric: string\ndelta_vs_B: double\nci95_low: double\nci95_high: double\ndelta_seed0: double\ndelta_seed1: double",
+      "nulls": {
+        "variant": 0,
+        "description": 0,
+        "metric": 0,
+        "delta_vs_B": 0,
+        "ci95_low": 0,
+        "ci95_high": 0,
+        "delta_seed0": 0,
+        "delta_seed1": 0
+      }
+    },
+    "open-pool/dataq4_runs.csv": {
+      "rows": 10,
+      "schema": "balanced_acc: double\ndescription: string\nbalanced_acc_prompt_centred: double\nbalanced_acc_half_B: double\nbalanced_acc_prompt_centred_half_B: double\nweak_label_recall: double\nvariant: string\nseed: int64\npassages: int64",
+      "nulls": {
+        "balanced_acc": 0,
+        "description": 0,
+        "balanced_acc_prompt_centred": 0,
+        "balanced_acc_half_B": 0,
+        "balanced_acc_prompt_centred_half_B": 0,
+        "weak_label_recall": 0,
+        "variant": 0,
+        "seed": 0,
+        "passages": 0
+      }
+    },
+    "open-pool/dataq_results.csv": {
+      "rows": 18,
+      "schema": "round: int64\nvariant: string\ndescription: string\nseed: int64\npassages: int64\nbalanced_acc: double\nbalanced_acc_prompt_centred: double\nbalanced_acc_half_B: double\nweak_label_recall: double",
+      "nulls": {
+        "round": 0,
+        "variant": 0,
+        "description": 0,
+        "seed": 0,
+        "passages": 0,
+        "balanced_acc": 0,
+        "balanced_acc_prompt_centred": 0,
+        "balanced_acc_half_B": 10,
+        "weak_label_recall": 0
+      }
+    },
+    "open-pool/fidelity_by_label.csv": {
+      "rows": 18,
+      "schema": "model: string\npool_passages: int64\nhit_pool: double\nfam_hit_pool: double\np_label_pool: double\nhit_real: double\nfam_hit_real: double\np_label_real: double\nfidelity_ratio: double",
+      "nulls": {
+        "model": 0,
+        "pool_passages": 0,
+        "hit_pool": 0,
+        "fam_hit_pool": 0,
+        "p_label_pool": 0,
+        "hit_real": 0,
+        "fam_hit_real": 0,
+        "p_label_real": 0,
+        "fidelity_ratio": 0
+      }
+    },
+    "open-pool/fidelity_by_reasoning.csv": {
+      "rows": 122,
+      "schema": "scope: string\nmodel: string\nsource_dataset: string\ngen_reasoning: string\npassages: int64\nhit_pool: double\nhit_real: double\nfidelity_ratio: double",
+      "nulls": {
+        "scope": 0,
+        "model": 0,
+        "source_dataset": 0,
+        "gen_reasoning": 0,
+        "passages": 0,
+        "hit_pool": 0,
+        "hit_real": 0,
+        "fidelity_ratio": 0
+      }
+    },
+    "open-pool/fidelity_by_source.csv": {
+      "rows": 536,
+      "schema": "source_dataset: string\nmodel: string\npassages: int64\nhit_pool: double\nhit_real: double\nfidelity_ratio: double\nfam_hit_pool: double\nfam_hit_real: double\np_label_pool: double\np_label_real: double\np_anthropic: double\np_google: double\np_moonshot: double\np_openai: double\np_qwen: double\np_zai: double",
+      "nulls": {
+        "source_dataset": 0,
+        "model": 0,
+        "passages": 0,
+        "hit_pool": 0,
+        "hit_real": 0,
+        "fidelity_ratio": 0,
+        "fam_hit_pool": 0,
+        "fam_hit_real": 0,
+        "p_label_pool": 0,
+        "p_label_real": 0,
+        "p_anthropic": 0,
+        "p_google": 0,
+        "p_moonshot": 0,
+        "p_openai": 0,
+        "p_qwen": 0,
+        "p_zai": 0
+      }
+    },
+    "open-pool/gemini37_unverified.parquet": {
+      "rows": 10838,
+      "schema": "id: large_string\ntext: large_string\nmodel: large_string\nlab: large_string\nprompt_group: large_string\nsource_dataset: large_string\nsource_file: large_string\nsource_license: large_string\norigin_hint: large_string\nn_words: int64\nalso_in: large_string\nn_sources: int64\nmax_cos_train: double\nmax_sim_train_prompt: double\nstyle_score: double\nflag_kb_proxy: bool\nflag_gemini37_routing_risk: bool\nflag_near_train_prompt: bool\nflag_train_prompt_regen: bool\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 2384",
+      "nulls": {
+        "id": 0,
+        "text": 0,
+        "model": 0,
+        "lab": 0,
+        "prompt_group": 0,
+        "source_dataset": 0,
+        "source_file": 0,
+        "source_license": 0,
+        "origin_hint": 0,
+        "n_words": 0,
+        "also_in": 0,
+        "n_sources": 0,
+        "max_cos_train": 0,
+        "max_sim_train_prompt": 0,
+        "style_score": 0,
+        "flag_kb_proxy": 0,
+        "flag_gemini37_routing_risk": 0,
+        "flag_near_train_prompt": 0,
+        "flag_train_prompt_regen": 0
+      }
+    },
+    "open-pool/ntl_open_pool.parquet": {
+      "rows": 231036,
+      "schema": "id: large_string\ntext: large_string\nmodel: large_string\nlab: large_string\nprompt_group: large_string\nsource_dataset: large_string\nsource_file: large_string\nsource_license: large_string\norigin_hint: large_string\nn_words: int64\nalso_in: large_string\nn_sources: int64\nmax_cos_train: double\nmax_sim_train_prompt: double\nstyle_score: double\nflag_kb_proxy: bool\nflag_gemini37_routing_risk: bool\nflag_near_train_prompt: bool\nflag_train_prompt_regen: bool\nprompt_canon: large_string\npanel_labels: int64\nprompt_evidence: large_string\nmatch_weight: double\ngen_reasoning: large_string\ngen_reasoning_evidence: large_string\ngen_reasoning_raw: large_string\ngen_route: large_string\ngen_served_model: large_string\ngen_date: large_string\nflag_kb_proxy_after_ruling: bool\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 3769",
+      "nulls": {
+        "id": 0,
+        "text": 0,
+        "model": 0,
+        "lab": 0,
+        "prompt_group": 0,
+        "source_dataset": 0,
+        "source_file": 0,
+        "source_license": 0,
+        "origin_hint": 0,
+        "n_words": 0,
+        "also_in": 0,
+        "n_sources": 0,
+        "max_cos_train": 0,
+        "max_sim_train_prompt": 0,
+        "style_score": 0,
+        "flag_kb_proxy": 0,
+        "flag_gemini37_routing_risk": 0,
+        "flag_near_train_prompt": 0,
+        "flag_train_prompt_regen": 0,
+        "prompt_canon": 0,
+        "panel_labels": 0,
+        "prompt_evidence": 0,
+        "match_weight": 0,
+        "gen_reasoning": 0,
+        "gen_reasoning_evidence": 0,
+        "gen_reasoning_raw": 0,
+        "gen_route": 0,
+        "gen_served_model": 0,
+        "gen_date": 0,
+        "flag_kb_proxy_after_ruling": 0
+      }
+    },
+    "open-pool/panel_gaps.csv": {
+      "rows": 181578,
+      "schema": "prompt_canon: string\nmissing_model: string",
+      "nulls": {
+        "prompt_canon": 0,
+        "missing_model": 0
+      }
+    },
+    "open-pool/per_model.csv": {
+      "rows": 18,
+      "schema": "model: string\nlab: string\npassages: int64\nsources: int64\nkb_proxy: int64",
+      "nulls": {
+        "model": 0,
+        "lab": 0,
+        "passages": 0,
+        "sources": 0,
+        "kb_proxy": 0
+      }
+    },
+    "open-pool/prompts.parquet": {
+      "rows": 17671,
+      "schema": "prompt_canon: large_string\nprompt_text: large_string\npanel_labels: int64\npassages: int64\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 565",
+      "nulls": {
+        "prompt_canon": 0,
+        "prompt_text": 0,
+        "panel_labels": 0,
+        "passages": 0
+      }
+    },
+    "open-pool/removal_summary.csv": {
+      "rows": 13,
+      "schema": "reason: string\nrows_removed: int64",
+      "nulls": {
+        "reason": 0,
+        "rows_removed": 0
+      }
+    },
+    "open-pool/removed_rows.csv": {
+      "rows": 89037,
+      "schema": "id: string\nreason: string",
+      "nulls": {
+        "id": 0,
+        "reason": 0
+      }
+    },
+    "open-pool/source_protocol.csv": {
+      "rows": 66,
+      "schema": "source_dataset: string\nsystem_prompt: string\ninstruction: string\nreasoning: string\nsampling: string\nroute: string\npost_processing: string\nserved_model_check: string\nnotes: string\nevidence: string",
+      "nulls": {
+        "source_dataset": 0,
+        "system_prompt": 0,
+        "instruction": 0,
+        "reasoning": 0,
+        "sampling": 0,
+        "route": 0,
+        "post_processing": 0,
+        "served_model_check": 0,
+        "notes": 0,
+        "evidence": 0
+      }
+    },
+    "open-pool/sources.csv": {
+      "rows": 66,
+      "schema": "source_dataset: string\nsource_license: string\npassages: int64\nmodels: int64",
+      "nulls": {
+        "source_dataset": 0,
+        "source_license": 0,
+        "passages": 0,
+        "models": 0
+      }
+    },
+    "open-pool/style_gap.csv": {
+      "rows": 9,
+      "schema": "feature: string\ntrain_real: double\npool_v7_raw: double\npool_v9_clean: double\ngap_raw: double\ngap_clean: double",
+      "nulls": {
+        "feature": 0,
+        "train_real": 0,
+        "pool_v7_raw": 0,
+        "pool_v9_clean": 0,
+        "gap_raw": 0,
+        "gap_clean": 0
+      }
+    },
+    "open-pool/typography_match.csv": {
+      "rows": 252,
+      "schema": "model: string\nmarker: string\ntrain_rate: double\npool_rate: double\npool_rate_weighted: double\neffective_sample_share: double",
+      "nulls": {
+        "model": 0,
+        "marker": 0,
+        "train_rate": 0,
+        "pool_rate": 0,
+        "pool_rate_weighted": 0,
+        "effective_sample_share": 0
+      }
+    },
+    "open-pool/v11_append_log.csv": {
+      "rows": 16,
+      "schema": "step: string\nrows: int64",
+      "nulls": {
+        "step": 0,
+        "rows": 0
+      }
+    },
+    "open-pool/v12_append_log.csv": {
+      "rows": 16,
+      "schema": "step: string\nrows: int64",
+      "nulls": {
+        "step": 0,
+        "rows": 0
+      }
+    },
+    "open-pool/v13_append_by_source.csv": {
+      "rows": 6,
+      "schema": "source_dataset: string\nsource_file: string\nrows in accepted source files: int64\nalready in pool (incl. side file and rows removed in v9/v11) / train: int64\nlength outside 36-275 words: int64\nnewline / markdown: int64\nrefusal: int64\nchat preamble / CJK: int64\ncut off mid-sentence: int64\ntypography the label never uses in train (em dash): int64\ncontent too similar to a train passage (cos >= 0.3): int64\nnear a train prompt (prompt-centroid cosine >= 0.4): int64\nadded in v13: int64",
+      "nulls": {
+        "source_dataset": 0,
+        "source_file": 0,
+        "rows in accepted source files": 0,
+        "already in pool (incl. side file and rows removed in v9/v11) / train": 0,
+        "length outside 36-275 words": 0,
+        "newline / markdown": 0,
+        "refusal": 0,
+        "chat preamble / CJK": 0,
+        "cut off mid-sentence": 0,
+        "typography the label never uses in train (em dash)": 0,
+        "content too similar to a train passage (cos >= 0.3)": 0,
+        "near a train prompt (prompt-centroid cosine >= 0.4)": 0,
+        "added in v13": 0
+      }
+    },
+    "open-pool/v13_append_log.csv": {
+      "rows": 16,
+      "schema": "step: string\nrows: int64",
+      "nulls": {
+        "step": 0,
+        "rows": 0
+      }
+    },
+    "open-pool/v14_append_by_source.csv": {
+      "rows": 16,
+      "schema": "source_dataset: string\nsource_file: string\nrows in accepted source files: int64\nalready in pool (incl. side file and rows removed in v9/v11) / train: int64\nlength outside 36-275 words: int64\nnewline / markdown: int64\nrefusal: int64\nchat preamble / CJK: int64\ncut off mid-sentence: int64\ntypography the label never uses in train (em dash): int64\ncontent too similar to a train passage (cos >= 0.3): int64\nnear a train prompt (prompt-centroid cosine >= 0.4): int64\nadded in v14: int64",
+      "nulls": {
+        "source_dataset": 0,
+        "source_file": 0,
+        "rows in accepted source files": 0,
+        "already in pool (incl. side file and rows removed in v9/v11) / train": 0,
+        "length outside 36-275 words": 0,
+        "newline / markdown": 0,
+        "refusal": 0,
+        "chat preamble / CJK": 0,
+        "cut off mid-sentence": 0,
+        "typography the label never uses in train (em dash)": 0,
+        "content too similar to a train passage (cos >= 0.3)": 0,
+        "near a train prompt (prompt-centroid cosine >= 0.4)": 0,
+        "added in v14": 0
+      }
+    },
+    "open-pool/v14_append_log.csv": {
+      "rows": 17,
+      "schema": "step: string\nrows: int64",
+      "nulls": {
+        "step": 0,
+        "rows": 0
+      }
+    },
+    "open-pool/v15_append_by_source.csv": {
+      "rows": 4,
+      "schema": "source_dataset: string\nsource_file: string\nrows in accepted source files: int64\nlength outside 36-275 words: int64\nnewline / markdown: int64\nchat preamble / CJK: int64\ncut off mid-sentence: int64\ntypography the label never uses in train (em dash): int64\ncontent too similar to a train passage (cos >= 0.3): int64\nnear a train prompt (prompt-centroid cosine >= 0.4): int64\nadded in v15: int64",
+      "nulls": {
+        "source_dataset": 0,
+        "source_file": 0,
+        "rows in accepted source files": 0,
+        "length outside 36-275 words": 0,
+        "newline / markdown": 0,
+        "chat preamble / CJK": 0,
+        "cut off mid-sentence": 0,
+        "typography the label never uses in train (em dash)": 0,
+        "content too similar to a train passage (cos >= 0.3)": 0,
+        "near a train prompt (prompt-centroid cosine >= 0.4)": 0,
+        "added in v15": 0
+      }
+    },
+    "open-pool/v15_append_log.csv": {
+      "rows": 17,
+      "schema": "step: string\nrows: int64",
+      "nulls": {
+        "step": 0,
+        "rows": 0
+      }
+    },
+    "open-pool/v16_append_by_source.csv": {
+      "rows": 2,
+      "schema": "source_dataset: string\nsource_file: string\nrows in accepted source files: int64\nalready in pool (incl. side file and rows removed in v9/v11) / train: int64\nlength outside 36-275 words: int64\nchat preamble / CJK: int64\ncut off mid-sentence: int64\ntypography the label never uses in train (em dash): int64\ncontent too similar to a train passage (cos >= 0.3): int64\nnear a train prompt (prompt-centroid cosine >= 0.4): int64\nadded in v16: int64",
+      "nulls": {
+        "source_dataset": 0,
+        "source_file": 0,
+        "rows in accepted source files": 0,
+        "already in pool (incl. side file and rows removed in v9/v11) / train": 0,
+        "length outside 36-275 words": 0,
+        "chat preamble / CJK": 0,
+        "cut off mid-sentence": 0,
+        "typography the label never uses in train (em dash)": 0,
+        "content too similar to a train passage (cos >= 0.3)": 0,
+        "near a train prompt (prompt-centroid cosine >= 0.4)": 0,
+        "added in v16": 0
+      }
+    },
+    "open-pool/v16_append_log.csv": {
+      "rows": 17,
+      "schema": "step: string\nrows: int64",
+      "nulls": {
+        "step": 0,
+        "rows": 0
+      }
+    }
+  },
+  "validation_rows": 540
+}

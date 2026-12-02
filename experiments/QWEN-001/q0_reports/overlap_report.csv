@@ -1,0 +1,8 @@
+﻿left,right,shared_unique_texts,affected_rows,duplicate_excess
+benchmarks-proxy,self,0,0,0
+benchmarks-proxy,official_train,0,0,
+benchmarks-proxy,EXP001_fixed_validation,0,0,
+open-pool,self,0,0,0
+open-pool,official_train,0,0,
+open-pool,EXP001_fixed_validation,0,0,
+benchmarks-proxy,open-pool,724,724,

@@ -1,0 +1,22 @@
+{
+  "id": "fariolgregg/name-that-llm-qwen001-q2-20261120",
+  "title": "Name That LLM QWEN001 Q2 20261120",
+  "code_file": "q2.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "model_sources": [
+    "arthurchariyasathian/qwen3-5-9b/PyTorch/fp16/1"
+  ],
+  "docker_image": "",
+  "machine_shape": "NvidiaTeslaT4"
+}
